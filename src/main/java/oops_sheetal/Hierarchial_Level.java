@@ -7,7 +7,7 @@ public class Hierarchial_Level {
 }
 
 class child1 extends Hierarchial_Level {
-    public static void test() {
+    public void test() {
         System.out.println("Static : Child1 Class : test");
     }
 }
@@ -22,7 +22,7 @@ class child2 extends Hierarchial_Level {
         c1.Parent();
         c1.test1();
 
-        child1 c2 = new child1();
+       child1 c2 = new child1();
         c2.test();
 
     }

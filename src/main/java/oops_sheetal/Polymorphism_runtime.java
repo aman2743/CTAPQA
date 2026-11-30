@@ -9,10 +9,10 @@ public class Polymorphism_runtime {
     public void test2() {
         System.out.println("test2 : Non-Static : Parent ");
     }
-
+}
     // Child Class -:
 
-    class child extends Polymorphism_runtime {
+    class child9 extends Polymorphism_runtime {
         public void test1() {
             System.out.println("test3 : static : Child ");
         }
@@ -22,8 +22,9 @@ public class Polymorphism_runtime {
         }
 
         public static void main(String[] args) {
-            Polymorphism_runtime N1 = new Polymorphism_runtime();
+      //    child N1 = new child ();
+            child9 N1 = new child9();
             N1.test2();
         }
     }
-}
+

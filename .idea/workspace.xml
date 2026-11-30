@@ -6,300 +6,8 @@
   <component name="ChangeListManager">
     <list default="true" id="05f36dbf-929b-45e8-bb61-f58103befd62" name="Changes" comment="Commit code on 29th Sept">
       <changelist_data name="Aman Kumar" email="kush@274306" automatic="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/oops_sheetal/Hierarchial_Level.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oops_sheetal/Hierarchial_Level.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/oops_sheetal/Polymorphism_runtime.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oops_sheetal/Polymorphism_runtime.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Arrays.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Arrays.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/ClassAndObjects/AdditionOfTwoNumbers.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ClassAndObjects/AdditionOfTwoNumbers.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/ClassAndObjects/Car.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ClassAndObjects/Car.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/ClassAndObjects/CarNew.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ClassAndObjects/CarNew.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/ClassAndObjects/MainClass.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ClassAndObjects/MainClass.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/ClassAndObjects/Students.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ClassAndObjects/Students.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/ClassAndObjectsDef1/ClassAndObjects.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ClassAndObjectsDef1/ClassAndObjects.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JavaAssignment/ArrayAssignment.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JavaAssignment/ArrayAssignment.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JavaAssignment/Check_Prime_Number.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JavaAssignment/Check_Prime_Number.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JavaAssignment/Check_Prime_Number_V2.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JavaAssignment/Check_Prime_Number_V2.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JumpStatement/BreakCode1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JumpStatement/BreakCode1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JumpStatement/ContinueCode1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JumpStatement/ContinueCode1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JumpStatement/ShoppingCart.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JumpStatement/ShoppingCart.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenari7.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenari7.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenari7_manish.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenari7_manish.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenari8.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenari8.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenari8_new_M.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenari8_new_M.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenariTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenariTest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenari_Deepak.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenari_Deepak.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenari_preeti.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenari_preeti.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenario.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenario.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenario1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenario1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenario2.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenario2.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenario3.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenario3.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenario4.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenario4.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenario5.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenario5.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenario6.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenario6.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenario_Abhishek.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenario_Abhishek.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenario_Sheetal.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JumpStatement/SwitchCaseScenario_Sheetal.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Programs/PrimeNumber.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Programs/PrimeNumber.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Programs_Deepak/DuplicateElements.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Programs_Deepak/Practice.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Programs_Deepak/Practice.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/ArraySort.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/ArraySort.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/DuplicateNumber.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/DuplicateNumber.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/IntersactioArrays.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/IntersactioArrays.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/KthLargest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/KthLargest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/MajorityElement.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/MajorityElement.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/MergedArrays.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/MergedArrays.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/MissingNumber.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/MissingNumber.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/NonRepeated.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/NonRepeated.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/ReversedArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/ReversedArray.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/SecondHighest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/SecondHighest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/SumEqualsToTarget.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/SumEqualsToTarget.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/ZerosToTheEnd.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Programs_Deepak/arrays/ZerosToTheEnd.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Programs_Deepak/strings/Strings.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Programs_Deepak/strings/Strings.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Sheetal_001/Missing_Value.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Sheetal_001/Missing_Value.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Sheetal_001/Neg_Positive_1d.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Sheetal_001/Neg_Positive_1d.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Sheetal_001/Odd_even_1d.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Sheetal_001/Odd_even_1d.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Sheetal_001/Reverse_1D.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Sheetal_001/Reverse_1D.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Sheetal_001/Search_Value_1d.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Sheetal_001/Search_Value_1d.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Sheetal_001/Sum_Of_array1D.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Sheetal_001/Sum_Of_array1D.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Sheetal_001/do_While_loop.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Sheetal_001/do_While_loop.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Sheetal_001/duplicate_Value.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Sheetal_001/duplicate_Value.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Sheetal_001/intersections_2array.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Sheetal_001/intersections_2array.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Sheetal_001/merge_value2D.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Sheetal_001/merge_value2D.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Sheetal_001/move_zero.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Sheetal_001/move_zero.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Sheetal_001/non_repeating_value.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Sheetal_001/non_repeating_value.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Sheetal_001/prime_number.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Sheetal_001/prime_number.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Sheetal_001/second_largest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Sheetal_001/second_largest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Sheetal_001/second_smallest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Sheetal_001/second_smallest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Sheetal_001/smallest_largest_1A.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Sheetal_001/smallest_largest_1A.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Sheetal_001/with_scanner_class.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Sheetal_001/with_scanner_class.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/CharAtMethod.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/CharAtMethod.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/CharAtMethodReverse.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/CharAtMethodReverse.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/ConcateMethodInAString.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/ConcateMethodInAString.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/ConcateMethodInAString1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/ConcateMethodInAString1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/ConcateMethodInAString2.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/ConcateMethodInAString2.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/EqualsIgnoreCaseBrowser.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/EqualsIgnoreCaseBrowser.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/EqualsInString.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/EqualsInString.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/IndexOfMethod.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/IndexOfMethod.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/IsEmptyMethod.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/IsEmptyMethod.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/ReplaceAllMethodInString.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/ReplaceAllMethodInString.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/ReplaceFirstExample.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/ReplaceFirstExample.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/ReplaceMethodInString.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/ReplaceMethodInString.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/ReplaceMethodInString1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/ReplaceMethodInString1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/ReverseString.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/ReverseString.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/SplitStringInJava.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/SplitStringInJava.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/SplitStringInJava1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/SplitStringInJava1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/StackExample.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/StackExample.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/StringBasics.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/StringBasics.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/StringLiteralCode.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/StringLiteralCode.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/StringLiteralCode1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/StringLiteralCode1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/StringUsingNewKeyword.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/StringUsingNewKeyword.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/StringUsingNewKeyword1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/StringUsingNewKeyword1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/SubStringInJava.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/SubStringInJava.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/ToCharArrayMethod.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/ToCharArrayMethod.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/StringInJava/ToCharArrayMethodReverse.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/StringInJava/ToCharArrayMethodReverse.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/abstractClassInJava/Animal.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/abstractClassInJava/Animal.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/abstractClassInJava/Dog.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/abstractClassInJava/Dog.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/abstractClassInJava/Tiger.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/abstractClassInJava/Tiger.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/abstractClassInJava2/Bike.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/abstractClassInJava2/Bike.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/abstractClassInJava2/Car.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/abstractClassInJava2/Car.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/abstractClassInJava2/Vehicle.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/abstractClassInJava2/Vehicle.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/AlphabetTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/AlphabetTest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/Arr0.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/Arr0.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/Arr01.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/Arr01.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/Arr1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/Arr1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/Arr2.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/Arr2.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/Arr3.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/Arr3.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/BubbleShortArray_AscendingOrder.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/BubbleShortArray_AscendingOrder.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/BubbleSort.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/BubbleSort.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/BubbleSortDescending.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/BubbleSortDescending.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/LargestNumberFromTwoArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/LargestNumberFromTwoArray.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/LargestNumberFromTwoArrayNew.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/LargestNumberFromTwoArrayNew.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/LargestNumberInArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/LargestNumberInArray.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/LargestNumberInArray1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/LargestNumberInArray1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/LargestSmallestNumberInArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/LargestSmallestNumberInArray.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/LowestNumberFromTwoArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/LowestNumberFromTwoArray.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/MD000.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/MD000.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/MDArray00.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/MDArray00.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/MDArray01.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/MDArray01.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/MDArray02.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/MDArray02.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/MDArray03.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/MDArray03.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/SecondHighestNumberInAnArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/SecondHighestNumberInAnArray.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/SmallestNumberInArray1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/SmallestNumberInArray1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Arrary_ArrayName_String.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Arrary_ArrayName_String.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Arrary_ArrayName_StringUced_forEach.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Arrary_ArrayName_StringUced_forEach.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/ArrayInt_Used_ForEach.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/ArrayInt_Used_ForEach.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Array_ArrayName_Char.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Array_ArrayName_Char.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Array_ArrayName_CharForEach.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Array_ArrayName_CharForEach.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Array_ArrayName_Double.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Array_ArrayName_Double.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Array_ArrayName_Double_foreach.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Array_ArrayName_Double_foreach.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Array_ArrayName_Float.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Array_ArrayName_Float.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Array_ArrayName_FloatEach_Loop.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Array_ArrayName_FloatEach_Loop.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Array_ArrayName_Int.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Array_ArrayName_Int.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Array_ArrayName_Int_used_forloop.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Array_ArrayName_Int_used_forloop.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayinjavamanish/BubbleshortA.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayinjavamanish/BubbleshortA.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayinjavamanish/BubbleshortD.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayinjavamanish/BubbleshortD.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayinjavamanish/Largestno.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayinjavamanish/Largestno.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayinjavamanish/Multi2DArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayinjavamanish/Multi2DArray.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayinjavamanish/SumMulti2DArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayinjavamanish/SumMulti2DArray.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayinjavamanish/ThreeDArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayinjavamanish/ThreeDArray.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayinjavamanish/booleancode.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayinjavamanish/booleancode.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayinjavamanish/charcode.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayinjavamanish/charcode.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayinjavamanish/demo.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayinjavamanish/demo.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayinjavamanish/doublecode.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayinjavamanish/doublecode.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayinjavamanish/evenno.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayinjavamanish/evenno.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayinjavamanish/floatcode.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayinjavamanish/floatcode.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayinjavamanish/intcode.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayinjavamanish/intcode.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayinjavamanish/longcode.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayinjavamanish/longcode.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayinjavamanish/oddno.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayinjavamanish/oddno.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayinjavamanish/smallestno.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayinjavamanish/smallestno.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayinjavamanish/stringcode.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayinjavamanish/stringcode.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayinjavamanish/subtractno.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayinjavamanish/subtractno.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayinjavamanish/sumno.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayinjavamanish/sumno.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayinjavamanish/test.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayinjavamanish/test.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignment_Meraj/DuplicateElementInArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignment_Meraj/DuplicateElementInArray.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignment_Meraj/IntersectionOfTwoArrays.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignment_Meraj/IntersectionOfTwoArrays.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignment_Meraj/KthLargestElement.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignment_Meraj/KthLargestElement.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignment_Meraj/LongestConsecutiveSequence.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignment_Meraj/LongestConsecutiveSequence.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignment_Meraj/MajorityElement.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignment_Meraj/MajorityElement.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignment_Meraj/MaximumProfitStock.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignment_Meraj/MaximumProfitStock.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignment_Meraj/MaximumSubarraySum.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignment_Meraj/MaximumSubarraySum.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignment_Meraj/MergeTwoSortedArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignment_Meraj/MergeTwoSortedArray.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignment_Meraj/MissingNumberInArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignment_Meraj/MissingNumberInArray.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignment_Meraj/MoveAllZeroToEnd.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignment_Meraj/MoveAllZeroToEnd.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignment_Meraj/NonRepeatingElement.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignment_Meraj/NonRepeatingElement.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignment_Meraj/ProductOfArrayElement.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignment_Meraj/ProductOfArrayElement.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignment_Meraj/ReverseArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignment_Meraj/ReverseArray.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignment_Meraj/RotateArrayKposition.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignment_Meraj/RotateArrayKposition.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignment_Meraj/SecondLargestNumber.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignment_Meraj/SecondLargestNumber.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignment_Meraj/SortArrayZerosOnesTwoes.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignment_Meraj/SortArrayZerosOnesTwoes.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignment_Meraj/SumEqualTarget.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignment_Meraj/SumEqualTarget.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignmentmanish/ArrayIntersection.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignmentmanish/ArrayIntersection.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignmentmanish/ArrayReverse.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignmentmanish/ArrayReverse.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignmentmanish/Duplicateno.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignmentmanish/Duplicateno.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignmentmanish/FirstNonRepeating.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignmentmanish/FirstNonRepeating.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignmentmanish/Kthlargest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignmentmanish/Kthlargest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignmentmanish/MajorityElement.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignmentmanish/MajorityElement.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignmentmanish/MergeArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignmentmanish/MergeArray.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignmentmanish/MissingNum.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignmentmanish/MissingNum.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignmentmanish/MoveZeros.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignmentmanish/MoveZeros.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignmentmanish/PairSum.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignmentmanish/PairSum.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignmentmanish/ReverseArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignmentmanish/ReverseArray.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignmentmanish/RotateArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignmentmanish/RotateArray.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignmentmanish/Secondlargest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignmentmanish/Secondlargest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignmentmanish/StringRev.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignmentmanish/StringRev.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/assignmentmanish/sort012.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/assignmentmanish/sort012.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/constructorInJava/ConstructorCodeOne.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/constructorInJava/ConstructorCodeOne.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/constructorInJava/ConstructorCodeTwo.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/constructorInJava/ConstructorCodeTwo.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/constructorInJava/Students.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/constructorInJava/Students.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/constructorInJava/TypesOfConstructor.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/constructorInJava/TypesOfConstructor.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_Byte.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_Byte.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_Byte_manish.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_Byte_manish.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_Float.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_Float.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_boolean.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_boolean.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_boolean1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_boolean1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_boolean2.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_boolean2.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_char.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_char.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_double.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_double.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_int.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_int.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_long.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_long.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_short.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJava/Data_Types_short.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJava/Hello.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJava/Hello.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJava/Non_Primitive_Data_Types.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJava/Non_Primitive_Data_Types.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJava/Numeric_Data_Types.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJava/Numeric_Data_Types.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJavaa/Data_Types_Byte.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJavaa/Data_Types_Byte.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJavaa/Data_Types_Float.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJavaa/Data_Types_Float.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJavaa/Data_Types_boolean.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJavaa/Data_Types_boolean.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJavaa/Data_Types_char.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJavaa/Data_Types_char.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJavaa/Data_Types_double.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJavaa/Data_Types_double.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJavaa/Data_Types_int.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJavaa/Data_Types_int.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJavaa/Data_Types_long.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJavaa/Data_Types_long.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJavaa/Data_Types_short.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJavaa/Data_Types_short.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJavaa/Non_Primitive_Data_Types.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJavaa/Non_Primitive_Data_Types.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/dataTypesInJavaa/Numeric_Data_Types.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/dataTypesInJavaa/Numeric_Data_Types.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/forloopinjava/Primenumber.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/forloopinjava/Primenumber.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/homeLoan/AdityaBirla.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/homeLoan/AdityaBirla.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/homeLoan/HDFCBank.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/homeLoan/HDFCBank.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/homeLoan/ICICIBank.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/homeLoan/ICICIBank.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/homeLoan/PolicyBazar.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/homeLoan/PolicyBazar.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/inheritanceHierarchial/ClassA.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/inheritanceHierarchial/ClassA.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/inheritanceHierarchial/ClassB.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/inheritanceHierarchial/ClassB.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/inheritanceHierarchial/ClassC.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/inheritanceHierarchial/ClassC.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/inheritanceInJava/GraduateStudents.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/inheritanceInJava/GraduateStudents.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/inheritanceInJava/Programmer.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/inheritanceInJava/Programmer.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/inheritanceInJava/Students.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/inheritanceInJava/Students.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/ATM.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/ATM.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/ATM2.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/ATM2.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/ATM3.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/ATM3.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/ATM4.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/ATM4.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/ATM5.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/ATM5.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/ATM6.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/ATM6.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/ATM6_Abhishek.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/ATM6_Abhishek.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/BankMenu.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/BankMenu.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/DoWhileLoopInJava.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/DoWhileLoopInJava.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/ForEachLoopInJava.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/ForEachLoopInJava.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/ForEachLoopInJava1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/ForEachLoopInJava1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/ForEachLoopInJavaCode2.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/ForEachLoopInJavaCode2.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/ForLoopInJavaCode.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/ForLoopInJavaCode.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/ForLoopInJavaCode1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/ForLoopInJavaCode1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/ScannerExample.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/ScannerExample.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/SquarePatternInJava.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/SquarePatternInJava.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/StarPattern1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/StarPattern1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/StarPattern2.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/StarPattern2.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/StarPattern3.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/StarPattern3.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/StarPattern4.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/StarPattern4.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/SumOF1To10Numbers.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/SumOF1To10Numbers.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/loopsInJava/WhileLoopInJava.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/loopsInJava/WhileLoopInJava.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/methodInJava/TestClass.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/methodInJava/TestClass.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/methodOverride/ClassAAA.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/methodOverride/ClassAAA.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/methodOverride/ClassBBB.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/methodOverride/ClassBBB.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/oopsInJava/MainMethodOverload.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/oopsInJava/MainMethodOverload.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/oopsInJava/MethodOverloading.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/oopsInJava/MethodOverloading.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/oops_sheetal/Constructor_01.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/oops_sheetal/Constructor_01.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/oops_sheetal/Hierarchial_Level.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/oops_sheetal/Hierarchial_Level.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/oops_sheetal/Inheritance_Single.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/oops_sheetal/Inheritance_Single.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/oops_sheetal/MethodOverloading.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/oops_sheetal/MethodOverloading.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/oops_sheetal/Multi_Level.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/oops_sheetal/Multi_Level.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/oops_sheetal/Parent.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/oops_sheetal/Parent.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/oops_sheetal/Polymorphism_Compile.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/oops_sheetal/Polymorphism_Compile.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/oops_sheetal/Polymorphism_runtime$child.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/oops_sheetal/Polymorphism_runtime.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/oops_sheetal/Polymorphism_runtime.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/oops_sheetal/child.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/oops_sheetal/child.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/oops_sheetal/child1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/oops_sheetal/child1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/oops_sheetal/child2.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/oops_sheetal/child2.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/oops_sheetal/test1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/oops_sheetal/test1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/operatorsInJava/ArithmeticOperator.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/operatorsInJava/ArithmeticOperator.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/operatorsInJava/AssignmentOperator.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/operatorsInJava/AssignmentOperator.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/operatorsInJava/LogicalOperator.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/operatorsInJava/LogicalOperator.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/operatorsInJava/RelationalOperatorInJava.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/operatorsInJava/RelationalOperatorInJava.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/operatorsInJava/UnaryOperatorInJava.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/operatorsInJava/UnaryOperatorInJava.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/operatorsInJava/UnaryOperatorInJava1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/operatorsInJava/UnaryOperatorInJava1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/operatorsInJava/UnaryOperatorInJava2.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/operatorsInJava/UnaryOperatorInJava2.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/operatorsInJava/UnaryOperatorInJava3.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/operatorsInJava/UnaryOperatorInJava3.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/operatorsInJava/UnaryOperatorInJava4.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/operatorsInJava/UnaryOperatorInJava4.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/operatorsInJava/UnaryOperatorInJava5.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/operatorsInJava/UnaryOperatorInJava5.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/prime_number/PrimeNumber_java.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/prime_number/PrimeNumber_java.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/prime_number/PrimeNumber_java2.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/prime_number/PrimeNumber_java2.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/primenumberInJava/CheckPrimeNumber.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/primenumberInJava/CheckPrimeNumber.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/primenumberInJava/PrimeNumber.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/primenumberInJava/PrimeNumber.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/scannermanish/Primecode1Manish.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/scannermanish/Primecode1Manish.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/scannermanish/PrimecodeManish.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/scannermanish/PrimecodeManish.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/scannermanish/Primenumbermanish.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/scannermanish/Primenumbermanish.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/scannermanish/breakcode.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/scannermanish/breakcode.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/scannermanish/continuecode.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/scannermanish/continuecode.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/statementsInJava/IFJavaCode.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/statementsInJava/IFJavaCode.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/statementsInJava/IF_Else_JavaCode.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/statementsInJava/IF_Else_JavaCode.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/statementsInJava/If_Else_If_codeInJava.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/statementsInJava/If_Else_If_codeInJava.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/statementsInJava/Odd_Even_JavaCode.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/statementsInJava/Odd_Even_JavaCode.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/statementsInJava/SwapNumberWithoutThirdVariable.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/statementsInJava/SwapNumberWithoutThirdVariable.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/statementsInJava/SwapTheNumber.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/statementsInJava/SwapTheNumber.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/stringinjavamanish/CombineStringMethod.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/stringinjavamanish/CombineStringMethod.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/stringinjavamanish/Email.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/stringinjavamanish/Email.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/stringinjavamanish/FullName.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/stringinjavamanish/FullName.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/stringinjavamanish/Ignorecase.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/stringinjavamanish/Ignorecase.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/stringinjavamanish/Welcomewithname.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/stringinjavamanish/Welcomewithname.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/typeCasting/CastingCode.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/typeCasting/CastingCode.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/typeCasting/CastingCode_Narrowing.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/typeCasting/CastingCode_Narrowing.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/typeCasting/UnicodeTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/typeCasting/UnicodeTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/JavaConcept" beforeDir="false" afterPath="$PROJECT_DIR$/JavaConcept" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -314,6 +22,7 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Interface" />
         <option value="Class" />
       </list>
     </option>
@@ -326,7 +35,7 @@
     </option>
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="main" />
+        <entry key="$PROJECT_DIR$" value="AMANCTAP" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -360,17 +69,14 @@
   <component name="ProjectSessionTemplates">
     <option name="panelTemplate">
       <template>
-        <option name="ensembleEnabled" value="true" />
-        <option name="ensembleTierId" value="balance" />
-        <option name="modeId" value="Agent" />
+        <option name="modeId" value="Ask" />
         <option name="model">
           <model>
             <option name="modelType" value="builtin_id" />
-            <option name="modelValue" value="ensemble" />
+            <option name="modelValue" value="auto" />
           </model>
         </option>
-        <option name="targetType" value="BACKGROUND" />
-        <option name="worktreeMode" value="WORKSPACE" />
+        <option name="targetType" value="LOCAL" />
       </template>
     </option>
     <option name="version" value="1" />
@@ -379,74 +85,80 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.Abstract01.executor&quot;: &quot;Run&quot;,
-    &quot;Application.AbstractClaas_Only.executor&quot;: &quot;Run&quot;,
-    &quot;Application.AdditionOfTwoNumbers.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Arr1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Arr2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ArraySort.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Arrays.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Bike.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Car.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ClassB.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ClassC.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ConstructorCodeOne.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ConstructorCodeTwo.executor&quot;: &quot;Debug&quot;,
-    &quot;Application.Dog.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DuplicateElements.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DuplicateNumber.executor&quot;: &quot;Run&quot;,
-    &quot;Application.IntersactioArrays.executor&quot;: &quot;Run&quot;,
-    &quot;Application.KthLargest.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MainClass.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MainMethodOverload.executor&quot;: &quot;Debug&quot;,
-    &quot;Application.MajorityElement.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MergedArrays.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MergedTwoArrays.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MethodOverloading.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MissingNumber.executor&quot;: &quot;Run&quot;,
-    &quot;Application.NonRepeated.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Practice.executor&quot;: &quot;Run&quot;,
-    &quot;Application.PrimeNumber.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Programmer.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ReversedArray.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SecondHighest.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Strings.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Students.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SumEqualsToTarget.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Tiger.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TypesOfConstructor.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ZerosToTheEnd (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ZerosToTheEnd (2).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ZerosToTheEnd (3).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ZerosToTheEnd (4).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ZerosToTheEnd.executor&quot;: &quot;Run&quot;,
-    &quot;Application.amazon.executor&quot;: &quot;Run&quot;,
-    &quot;Application.child2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.child9.executor&quot;: &quot;Run&quot;,
-    &quot;Application.constructorInJava.Students.executor&quot;: &quot;Debug&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;Sheetal&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Aman Kumar/IdeaProjects/JavaCode/src/main/java/methodOverride&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.AdditionOfTwoNumbers.executor": "Run",
+    "Application.AllAccessModifiersExample.executor": "Run",
+    "Application.Arr1.executor": "Run",
+    "Application.Arr2.executor": "Run",
+    "Application.ArraySort.executor": "Run",
+    "Application.Arrays.executor": "Run",
+    "Application.Bike.executor": "Run",
+    "Application.Car.executor": "Run",
+    "Application.CheckedExample.executor": "Run",
+    "Application.CheckedExample1.executor": "Run",
+    "Application.ClassB.executor": "Run",
+    "Application.ClassC.executor": "Run",
+    "Application.ConstructorCodeOne.executor": "Run",
+    "Application.ConstructorCodeTwo.executor": "Debug",
+    "Application.Dog.executor": "Run",
+    "Application.DuplicateElements.executor": "Run",
+    "Application.DuplicateNumber.executor": "Run",
+    "Application.EncapsulationExample.executor": "Debug",
+    "Application.ExceptionCode.executor": "Run",
+    "Application.ExceptionHandle.executor": "Run",
+    "Application.IntersactioArrays.executor": "Run",
+    "Application.KthLargest.executor": "Run",
+    "Application.MainClass.executor": "Run",
+    "Application.MainMethodOverload.executor": "Debug",
+    "Application.MajorityElement.executor": "Run",
+    "Application.MergedArrays.executor": "Run",
+    "Application.MergedTwoArrays.executor": "Run",
+    "Application.MethodOverloading.executor": "Run",
+    "Application.MissingNumber.executor": "Run",
+    "Application.NonRepeated.executor": "Run",
+    "Application.Practice.executor": "Run",
+    "Application.PrimeNumber.executor": "Run",
+    "Application.PrivateAccessModifierExample.executor": "Run",
+    "Application.Programmer.executor": "Run",
+    "Application.ReversedArray.executor": "Run",
+    "Application.SecondHighest.executor": "Run",
+    "Application.Strings.executor": "Run",
+    "Application.Students.executor": "Run",
+    "Application.SumEqualsToTarget.executor": "Run",
+    "Application.Test.executor": "Debug",
+    "Application.Test0.executor": "Run",
+    "Application.Test1.executor": "Run",
+    "Application.Test2.executor": "Run",
+    "Application.Tiger.executor": "Run",
+    "Application.TypesOfConstructor.executor": "Run",
+    "Application.ZerosToTheEnd (1).executor": "Run",
+    "Application.ZerosToTheEnd (2).executor": "Run",
+    "Application.ZerosToTheEnd (3).executor": "Run",
+    "Application.ZerosToTheEnd (4).executor": "Run",
+    "Application.ZerosToTheEnd.executor": "Run",
+    "Application.constructorInJava.Students.executor": "Debug",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/Aman Kumar/IdeaProjects/JavaCode/src/main/java/methodOverride",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Problems",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "run.code.analysis.last.selected.profile": "pProject Default",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\Aman Kumar\IdeaProjects\JavaCode\src\main\java\methodOverride" />
@@ -454,21 +166,22 @@
       <recent name="$PROJECT_DIR$/target" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="exceptionsInJavaCode" />
       <recent name="constructorInJava" />
       <recent name="ClassAndObjects" />
       <recent name="Programs_Deepak" />
       <recent name="JumpStatement" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.ReversedArray">
-    <configuration name="Bike" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Application.CheckedExample1">
+    <configuration name="CheckedExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="ALTERNATIVE_JRE_PATH" value="26" />
       <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="abstractClassInJava2.Bike" />
+      <option name="MAIN_CLASS_NAME" value="exceptionsInJavaCode.CheckedExample" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="abstractClassInJava2.*" />
+          <option name="PATTERN" value="exceptionsInJavaCode.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -476,14 +189,14 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Car" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+    <configuration name="CheckedExample1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="ALTERNATIVE_JRE_PATH" value="26" />
       <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="abstractClassInJava2.Car" />
+      <option name="MAIN_CLASS_NAME" value="exceptionsInJavaCode.CheckedExample1" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="abstractClassInJava2.*" />
+          <option name="PATTERN" value="exceptionsInJavaCode.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -491,29 +204,14 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ClassB" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+    <configuration name="ExceptionHandle" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="ALTERNATIVE_JRE_PATH" value="26" />
       <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="inheritanceHierarchial.ClassB" />
+      <option name="MAIN_CLASS_NAME" value="exceptionsInJavaCode.ExceptionHandle" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="inheritanceHierarchial.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="Dog" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="ALTERNATIVE_JRE_PATH" value="26" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="abstractClassInJava.Dog" />
-      <module name="JavaCode" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="abstractClassInJava.*" />
+          <option name="PATTERN" value="exceptionsInJavaCode.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -551,14 +249,29 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Tiger" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+    <configuration name="Test0" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="ALTERNATIVE_JRE_PATH" value="26" />
       <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="abstractClassInJava.Tiger" />
+      <option name="MAIN_CLASS_NAME" value="exceptionsInJavaCode.Test0" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="abstractClassInJava.*" />
+          <option name="PATTERN" value="exceptionsInJavaCode.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Test1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="26" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="exceptionsInJavaCode.Test1" />
+      <module name="JavaCode" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="exceptionsInJavaCode.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -575,24 +288,32 @@
       </method>
     </configuration>
     <list>
-      <item itemvalue="Application.Bike" />
-      <item itemvalue="Application.Car" />
-      <item itemvalue="Application.ClassB" />
-      <item itemvalue="Application.Dog" />
       <item itemvalue="Application.ReversedArray" />
       <item itemvalue="Application.Strings" />
-      <item itemvalue="Application.Tiger" />
       <item itemvalue="Application.second_smallest" />
+      <item itemvalue="Application.CheckedExample" />
+      <item itemvalue="Application.CheckedExample1" />
+      <item itemvalue="Application.Test0" />
+      <item itemvalue="Application.ExceptionHandle" />
+      <item itemvalue="Application.Test1" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.Car" />
-        <item itemvalue="Application.Bike" />
-        <item itemvalue="Application.Tiger" />
-        <item itemvalue="Application.Dog" />
-        <item itemvalue="Application.ClassB" />
+        <item itemvalue="Application.CheckedExample1" />
+        <item itemvalue="Application.CheckedExample" />
+        <item itemvalue="Application.Test0" />
+        <item itemvalue="Application.Test1" />
+        <item itemvalue="Application.ExceptionHandle" />
       </list>
     </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10315.125" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10315.125" />
+      </set>
+    </attachedChunks>
   </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
@@ -679,6 +400,10 @@
           </properties>
           <option name="timeStamp" value="11" />
         </line-breakpoint>
+        <breakpoint type="java-exception">
+          <properties class="java.lang.ArithmeticException" package="java.lang" />
+          <option name="timeStamp" value="17" />
+        </breakpoint>
       </breakpoints>
     </breakpoint-manager>
   </component>

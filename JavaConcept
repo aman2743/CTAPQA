@@ -130,3 +130,42 @@ In Exception object we are having three information:
 1. Name of the exception
 2. Description of the exception
 3. Stack trace of the exception
+
+Methods to print exception information:
+1. printStackTrace() - This method prints the stack trace of the exception to the standard error stream. It provides information about the sequence of method calls that led to the exception, helping in
+2. getMessage() - This method returns a detailed message about the exception, which can be useful for understanding the cause of the error.
+3. toString() - This method returns a string representation of the exception, including the name of the exception and its message.
+Difference between throw and throws:
+1. throw:
+- The throw keyword is used to explicitly throw an exception from a method or a block of code
+- It is followed by an instance of the exception class that you want to throw.
+- It is used within the method body to indicate that an exception has occurred and needs to be handled.
+- Example:
+```java
+public void divide(int a, int b) {
+    if (b == 0) {
+        throw new ArithmeticException("Division by zero is not allowed.");
+    }
+    System.out.println("Result: " + (a / b));
+}
+2. throws:
+- The throws keyword is used in the method signature to declare that a method may throw one or more exceptions.
+- It is followed by a list of exception classes that the method may throw.
+- It is used to indicate to the caller of the method that it may throw certain exceptions and they need to be handled.
+- Example:
+```java
+public void readFile(String fileName) throws IOException {
+    // Method implementation
+}
+
+Keywords in Java:
+1. Keywords are reserved words in Java that have a predefined meaning and cannot be used as
+identifiers
+List of some commonly used keywords in Java:
+- abstract
+- asser
+- boolean
+- break
+More Keywords:
+this,super,final,finally,finalize,throw,throws,static
+

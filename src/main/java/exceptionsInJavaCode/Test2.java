@@ -10,7 +10,6 @@ public class Test2 {
         System.out.println("In doStuff");
         System.out.println(10/0);
         doMoreStuff();
-
     }
 
     public static void doMoreStuff() {

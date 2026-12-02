@@ -11,8 +11,6 @@
       <changelist_data name="Aman Kumar" email="kush@274306" automatic="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/JavaConcept" beforeDir="false" afterPath="$PROJECT_DIR$/JavaConcept" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/Test2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/Test2.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/Test2.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/Test2.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -77,9 +75,8 @@
         <option name="modeId" value="Ask" />
         <option name="model">
           <model>
-            <option name="modelProviderName" value="Ollama" />
-            <option name="modelType" value="byok_id" />
-            <option name="modelValue" value="llama3.2:latest" />
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="auto" />
           </model>
         </option>
         <option name="targetType" value="LOCAL" />
@@ -109,6 +106,7 @@
     "Application.ClassC.executor": "Run",
     "Application.ConstructorCodeOne.executor": "Run",
     "Application.ConstructorCodeTwo.executor": "Debug",
+    "Application.Demo.executor": "Debug",
     "Application.Dog.executor": "Run",
     "Application.DuplicateElements.executor": "Run",
     "Application.DuplicateNumber.executor": "Run",
@@ -119,6 +117,7 @@
     "Application.KthLargest.executor": "Run",
     "Application.Main (1).executor": "Run",
     "Application.Main.executor": "Run",
+    "Application.MainClass (1).executor": "Run",
     "Application.MainClass.executor": "Run",
     "Application.MainMethodOverload.executor": "Debug",
     "Application.MajorityElement.executor": "Run",
@@ -128,6 +127,7 @@
     "Application.MissingNumber.executor": "Run",
     "Application.NonRepeated.executor": "Run",
     "Application.NullPointerExceptionExample.executor": "Run",
+    "Application.OuterClass.executor": "Run",
     "Application.Practice.executor": "Run",
     "Application.PrimeNumber.executor": "Run",
     "Application.PrivateAccessModifierExample.executor": "Run",
@@ -190,11 +190,11 @@
       <recent name="JumpStatement" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.OuterClass">
-    <configuration name="Main (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Application.Demo">
+    <configuration name="Demo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="ALTERNATIVE_JRE_PATH" value="26" />
       <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="staticKeywordsCode.Main" />
+      <option name="MAIN_CLASS_NAME" value="staticKeywordsCode.Demo" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
@@ -221,14 +221,29 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="NullPointerExceptionExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+    <configuration name="MainClass (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="ALTERNATIVE_JRE_PATH" value="26" />
       <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="exceptionsInJavaCode.NullPointerExceptionExample" />
+      <option name="MAIN_CLASS_NAME" value="staticKeywordsCode.MainClass" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="exceptionsInJavaCode.*" />
+          <option name="PATTERN" value="staticKeywordsCode.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MainClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="26" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="staticKeywordsCode.MainClass" />
+      <module name="JavaCode" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="staticKeywordsCode.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -281,21 +296,6 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ThrowsKeywordInJava" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="ALTERNATIVE_JRE_PATH" value="26" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="exceptionsInJavaCode.ThrowsKeywordInJava" />
-      <module name="JavaCode" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="exceptionsInJavaCode.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <configuration default="true" type="Application" factoryName="Application">
       <option name="ALTERNATIVE_JRE_PATH" value="26" />
       <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
@@ -308,19 +308,19 @@
       <item itemvalue="Application.ReversedArray" />
       <item itemvalue="Application.Strings" />
       <item itemvalue="Application.second_smallest" />
+      <item itemvalue="Application.Demo" />
+      <item itemvalue="Application.MainClass" />
+      <item itemvalue="Application.MainClass (1)" />
       <item itemvalue="Application.Main" />
-      <item itemvalue="Application.Main (1)" />
       <item itemvalue="Application.OuterClass" />
-      <item itemvalue="Application.NullPointerExceptionExample" />
-      <item itemvalue="Application.ThrowsKeywordInJava" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.Demo" />
+        <item itemvalue="Application.MainClass (1)" />
+        <item itemvalue="Application.MainClass" />
         <item itemvalue="Application.OuterClass" />
         <item itemvalue="Application.Main" />
-        <item itemvalue="Application.Main (1)" />
-        <item itemvalue="Application.NullPointerExceptionExample" />
-        <item itemvalue="Application.ThrowsKeywordInJava" />
       </list>
     </recent_temporary>
   </component>

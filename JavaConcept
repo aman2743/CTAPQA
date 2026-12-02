@@ -169,3 +169,25 @@ List of some commonly used keywords in Java:
 More Keywords:
 this,super,final,finally,finalize,throw,throws,static
 
+Collections in Java:
+Difference between Array and Collection:
+1. Array:
+- Fixed size: The size of an array is determined at the time of its creation and cannot be changed later.
+- Homogeneous: An array can only hold elements of the same data type.
+- Memory allocation: Arrays are allocated in contiguous memory locations.
+- Performance: Arrays provide fast access to elements using index-based access.
+2. Collection:
+- Dynamic size: Collections can grow or shrink in size dynamically as elements are added or removed.
+- Heterogeneous: Collections can hold elements of different data types (if using generics, they can be type-safe).
+- Memory allocation: Collections may use different data structures (like linked lists, hash tables, etc)
+- Performance: Collections may have varying performance characteristics based on the underlying data structure used.
+
+What is Collection in Java?
+1. A collection is a group of individual objects represented as a single unit. A collection in Java is a framework that provides an architecture to store and manipulate a group of objects.
+2. It is part of the Java Collections Framework (JCF) and provides various interfaces, classes, and algorithms to work with data structures like lists, sets, queues, and maps
+3. Collections provide methods to add, remove, search, and sort elements, making it easier
+4. Collections can be categorized into three main types:
+   - List: An ordered collection that allows duplicate elements. Examples include ArrayList, LinkedList, and Vector.
+   - Set: A collection that does not allow duplicate elements. Examples include HashSet, LinkedHashSet, and TreeSet.
+   - Queue: A collection that follows the First-In-First-Out (FIFO) principle. Examples include LinkedList, PriorityQueue, and ArrayDeque.
+   - Map: A collection that maps keys to values, where each key is unique. Examples include HashMap, LinkedHashMap, and TreeMap.

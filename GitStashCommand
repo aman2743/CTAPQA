@@ -1,0 +1,9 @@
+git stash                       : Save current tracked changes
+git stash save "Login changes"	: Save changes with a description
+git stash list	                : Display all saved stashes
+git stash apply	                : Restore latest stash but keep it in stash list
+git stash pop	                : Restore latest stash and remove it from stash list
+git stash drop	                : Delete a particular stash
+git stash clear	                : Delete all stashes
+git stash show                  : Show summary of stash changes
+git stash show stash@{0}        : Show details of a particular stash

@@ -22,9 +22,10 @@ public class Polymorphism_runtime {
         }
 
         public static void main(String[] args) {
-      //    child N1 = new child ();
-            child9 N1 = new child9();
+         Polymorphism_runtime N1 = new child9 ();
+         //   child9 N1 = new child9();
             N1.test2();
+            N1.test1();
         }
     }
 

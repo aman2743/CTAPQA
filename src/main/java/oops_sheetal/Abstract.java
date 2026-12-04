@@ -7,7 +7,7 @@ abstract class Abstract01 {
 
 }
 
- abstract class google extends Abstract01 {
+abstract class google extends Abstract01 {
     abstract void username();
     abstract void password();
 }

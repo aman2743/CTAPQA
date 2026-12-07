@@ -191,3 +191,39 @@ What is Collection in Java?
    - Set: A collection that does not allow duplicate elements. Examples include HashSet, LinkedHashSet, and TreeSet.
    - Queue: A collection that follows the First-In-First-Out (FIFO) principle. Examples include LinkedList, PriorityQueue, and ArrayDeque.
    - Map: A collection that maps keys to values, where each key is unique. Examples include HashMap, LinkedHashMap, and TreeMap.
+   List:
+  Properties of List interface:
+   a. Child interface of Collection interface
+   b. It allows duplicate elements
+   c. Insertion order is preserved, meaning that elements are stored in the order they are added to the list.
+
+   - The List interface is part of the java.util package and is widely used in Java programming for managing collections of data.
+1. An ordered collection that allows duplicate elements.
+2. Elements in a list can be accessed by their index, and the order of elements is
+maintained.
+3. Common implementations of the List interface include:
+   - ArrayList: A resizable array implementation of the List interface. It provides fast random access to elements but may have slower insertion and deletion operations compared to linked lists.
+   - LinkedList: A doubly-linked list implementation of the List interface. It allows for efficient insertion and deletion of   elements but may have slower random access compared to array-based lists.
+   - Vector: A synchronized resizable array implementation of the List interface. It is similar to ArrayList but is thread-safe, making it suitable for multi-threaded environments.
+
+   ArrayList:
+1. Duplicate elements are allowed in an ArrayList, meaning that you can add the same element multiple times.
+2. ArrayList is a resizable array implementation of the List interface in Java.
+3. Arraylist uses data structure and name of the data structure is dynamic array. It is part of the java.util package and provides a dynamic array that can grow or shrink in size as elements are added or removed.
+4. ArrayList can store heterogeneous data types but it is not recommended. It is better to use generics to ensure type safety.
+5. It provides fast random access to elements using an index, making it suitable for scenarios where frequent access to elements is required.
+6. ArrayList is not synchronized, meaning that it is not thread-safe. If multiple threads access an ArrayList concurrently, and at least one of the threads modifies the list structurally, it must be synchronized externally.
+
+LinkedList:
+1. LinkedList is a doubly-linked list implementation of the List interface in Java.
+2. It allows for efficient insertion and deletion of elements, especially in scenarios where elements are frequently added or removed from the list.
+3. LinkedList can store heterogeneous data types but it is not recommended. It is better to use generics to ensure type safety.
+4. It provides sequential access to elements, meaning that elements are accessed in the order they are stored in the list.
+5.  LinkedList is not synchronized, meaning that it is not thread-safe. If multiple threads access a LinkedList concurrently, and at least one of the threads modifies the list structurally, it must be synchronized externally.
+
+Vector:
+1. Vector is a synchronized resizable array implementation of the List interface in Java.
+2. It is similar to ArrayList but is thread-safe, making it suitable for multi-threaded environments.
+3. Vector can store heterogeneous data types but it is not recommended. It is better to use generics to ensure type safety.
+4. It provides fast random access to elements using an index, making it suitable for scenarios where frequent access to elements is required.
+6. Vector is synchronized, meaning that it is thread-safe. If multiple threads access a Vector concurrently, no external synchronization is required.

@@ -9,6 +9,7 @@ public class Arrary_ArrayName_String
         System.out.println(str[1]);
         System.out.println(str.length);
 
+
     }
 
 }

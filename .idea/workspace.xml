@@ -9,52 +9,8 @@
   <component name="ChangeListManager">
     <list default="true" id="05f36dbf-929b-45e8-bb61-f58103befd62" name="Changes" comment="Commit code on 29th Sept">
       <changelist_data name="Aman Kumar" email="kush@274306" automatic="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/MyResource.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/ArithmeticExceptionCode.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/ArithmeticExceptionCode1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/NullPointerExceptionExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/Test3.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/Test4.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/ThrowKeywordInJava.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/ThrowKeywordInJava1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/ThrowKeywordInJava2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/ThrowsKeywordInJava.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/keywordInJava/FinalKeyword.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/keywordInJava/Parent.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/keywordInJava/Vehicle.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/staticKeywordsCode/Calculator1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/staticKeywordsCode/Demo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/staticKeywordsCode/Employee.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/staticKeywordsCode/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/staticKeywordsCode/OuterClass.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/MyResource.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/ArithmeticExceptionCode.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/ArithmeticExceptionCode1.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/NullPointerExceptionExample.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/Test3.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/Test4.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/ThrowKeywordInJava.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/ThrowKeywordInJava1.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/ThrowKeywordInJava2.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/ThrowsKeywordInJava.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/keywordInJava/Child.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/keywordInJava/FinalKeyword.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/keywordInJava/Parent.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/keywordInJava/Vehicle.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/staticKeywordsCode/Calculator.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/staticKeywordsCode/Calculator1.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/staticKeywordsCode/Demo.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/staticKeywordsCode/Employee.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/staticKeywordsCode/Main.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/staticKeywordsCode/MainClass.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/staticKeywordsCode/OuterClass$InnerClass1.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/staticKeywordsCode/OuterClass$InnerClass2.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/staticKeywordsCode/OuterClass$InnerClass3.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/classes/staticKeywordsCode/OuterClass.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/JavaConcept" beforeDir="false" afterPath="$PROJECT_DIR$/JavaConcept" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/Test2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/Test2.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/Test2.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/Test2.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sheetal_001/Non_Repating_Char.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/sheetal_001/Non_Repating_Char.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -169,7 +125,9 @@
     "Application.MergedTwoArrays.executor": "Run",
     "Application.MethodOverloading.executor": "Run",
     "Application.MissingNumber.executor": "Run",
+    "Application.Multiple_repeating_Value.executor": "Run",
     "Application.NonRepeated.executor": "Run",
+    "Application.Non_Repating_Char.executor": "Run",
     "Application.NullPointerExceptionExample.executor": "Run",
     "Application.OuterClass.executor": "Run",
     "Application.Practice.executor": "Run",
@@ -208,7 +166,7 @@
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "copilot.chat.legacySessionMetadata.migrated": "true",
-    "git-widget-placeholder": "Merging Sheetal",
+    "git-widget-placeholder": "Sheetal",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "C:/Users/Aman Kumar/IdeaProjects/JavaCode/src/main/java/methodOverride",
     "node.js.detected.package.jshint": "true",

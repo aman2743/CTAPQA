@@ -227,3 +227,38 @@ Vector:
 3. Vector can store heterogeneous data types but it is not recommended. It is better to use generics to ensure type safety.
 4. It provides fast random access to elements using an index, making it suitable for scenarios where frequent access to elements is required.
 6. Vector is synchronized, meaning that it is thread-safe. If multiple threads access a Vector concurrently, no external synchronization is required.
+
+Set Collection:
+1. A Set is a collection that does not allow duplicate elements, meaning that each element in the set must be unique.
+2. The Set interface is part of the java.util package and is widely used in Java programming for managing collections of unique data.
+3. Common implementations of the Set interface include:
+   - HashSet: A hash table-based implementation of the Set interface. It provides constant  time performance for basic operations like add, remove, and contains, but does not guarantee any specific order of elements.
+   - LinkedHashSet: A hash table and linked list implementation of the Set interface. It maintains the insertion order of elements, meaning that elements are stored in the order they are added to the set.
+   - TreeSet: A red-black tree-based implementation of the Set interface. It provides a sorted set of elements, meaning that elements are stored in a specific order based on their natural ordering
+
+   HashSet:
+1. HashSet is a hash table-based implementation of the Set interface in Java i.e. the underlying data structure is a hash table.
+2. It does not allow duplicate elements, meaning that each element in the HashSet must be unique.
+3. Insertion order is not preserved.
+4. Heterogeneous data types are allowed.
+5. null values are allowed, but only one null value can be stored in a HashSet.
+6. HashSet is not synchronized, meaning that it is not thread-safe.
+7. initial size of HashSet is 16 and load factor is 0.75. When the number of elements exceeds the product of the initial size and load factor, the capacity of the HashSet is increased by doubling its size.
+
+LinkedHashSet:
+1. LinkedHashSet is a hash table and linked list implementation of the Set interface in Java.
+2. It maintains the insertion order of elements, meaning that elements are stored in the order they are added to the set.
+3. It does not allow duplicate elements.
+4. Heterogeneous data types are allowed.
+5. null values are allowed, but only one null value can be stored in a LinkedHashSet.
+6. LinkedHashSet is not synchronized, meaning that it is not thread-safe.
+7. initial size of LinkedHashSet is 16 and load factor is 0.75. When the number of elements exceeds the product of the initial size and load factor, the capacity of the LinkedHashSet is increased by doubling its size.
+
+TreeSet:
+1. TreeSet is a red-black tree-based implementation of the Set interface in Java.
+2. It provides a sorted set of elements, meaning that elements are stored in a specific order based on their natural ordering or a custom comparator.
+3. It does not allow duplicate elements.
+4. Heterogeneous data types are not allowed.
+5. null values are not allowed.
+6. TreeSet is not synchronized, meaning that it is not thread-safe.
+7. initial size of TreeSet is 16 and load factor is 0.75. When the number of elements exceeds the product of the initial size and load factor, the capacity of the TreeSet is increased by doubling its size.

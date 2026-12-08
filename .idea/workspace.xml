@@ -5,9 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="5de5ca3e-5747-431d-a757-678ad2b389b4" name="Changes" comment="test">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/JavaConcept" beforeDir="false" afterPath="$PROJECT_DIR$/JavaConcept" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/arraycode_singledim_java/Arrary_ArrayName_String.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/arraycode_singledim_java/Arrary_ArrayName_String.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Arrary_ArrayName_String.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arraycode_singledim_java/Arrary_ArrayName_String.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/JavaCollectionFramewordCode/StackCode1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JavaCollectionFramewordCode/StackCode1.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -76,9 +76,13 @@
     "Application.ArrayListCode1.executor": "Run",
     "Application.ArrayListCode2.executor": "Run",
     "Application.ArrayListCode3.executor": "Run",
+    "Application.HashSetCode1.executor": "Run",
+    "Application.LinkedHashSetCode1.executor": "Run",
     "Application.LinkedListCode.executor": "Run",
     "Application.ListCollectionCode.executor": "Run",
     "Application.StackCode1.executor": "Run",
+    "Application.TresSetCode.executor": "Run",
+    "Application.TresSetCode1.executor": "Run",
     "Application.VectorCode1.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -94,17 +98,18 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="JavaCollectionFramewordCode.SetCode" />
       <recent name="JavaCollectionFramewordCode" />
       <recent name="arrayInJava" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.StackCode1">
-    <configuration name="ArrayListCode2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="JavaCollectionFramewordCode.ArrayListCode2" />
+  <component name="RunManager" selected="Application.TresSetCode1">
+    <configuration name="HashSetCode1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="JavaCollectionFramewordCode.SetCode.HashSetCode1" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="JavaCollectionFramewordCode.*" />
+          <option name="PATTERN" value="JavaCollectionFramewordCode.SetCode.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -112,25 +117,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ArrayListCode3" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="JavaCollectionFramewordCode.ArrayListCode3" />
+    <configuration name="LinkedHashSetCode1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="JavaCollectionFramewordCode.SetCode.LinkedHashSetCode1" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="JavaCollectionFramewordCode.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="LinkedListCode" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="JavaCollectionFramewordCode.LinkedListCode" />
-      <module name="JavaCode" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="JavaCollectionFramewordCode.*" />
+          <option name="PATTERN" value="JavaCollectionFramewordCode.SetCode.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -151,12 +143,25 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="VectorCode1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="JavaCollectionFramewordCode.VectorCode1" />
+    <configuration name="TresSetCode" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="JavaCollectionFramewordCode.SetCode.TresSetCode" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="JavaCollectionFramewordCode.*" />
+          <option name="PATTERN" value="JavaCollectionFramewordCode.SetCode.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TresSetCode1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="JavaCollectionFramewordCode.SetCode.TresSetCode1" />
+      <module name="JavaCode" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="JavaCollectionFramewordCode.SetCode.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -166,11 +171,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.TresSetCode1" />
+        <item itemvalue="Application.TresSetCode" />
+        <item itemvalue="Application.LinkedHashSetCode1" />
+        <item itemvalue="Application.HashSetCode1" />
         <item itemvalue="Application.StackCode1" />
-        <item itemvalue="Application.VectorCode1" />
-        <item itemvalue="Application.LinkedListCode" />
-        <item itemvalue="Application.ArrayListCode3" />
-        <item itemvalue="Application.ArrayListCode2" />
       </list>
     </recent_temporary>
   </component>

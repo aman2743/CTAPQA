@@ -3,34 +3,58 @@
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
+  <component name="BackgroundAgentGlobalSettings">
+    <option name="selectedModelId" value="auto" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="05f36dbf-929b-45e8-bb61-f58103befd62" name="Changes" comment="Commit code on 29th Sept">
       <changelist_data name="Aman Kumar" email="kush@274306" automatic="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/oops_sheetal/Interface_01.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/MyResource.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/ArithmeticExceptionCode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/ArithmeticExceptionCode1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/NullPointerExceptionExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/Test3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/Test4.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/ThrowKeywordInJava.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/ThrowKeywordInJava1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/ThrowKeywordInJava2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/ThrowsKeywordInJava.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/keywordInJava/FinalKeyword.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/keywordInJava/Parent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/keywordInJava/Vehicle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/staticKeywordsCode/Calculator1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/staticKeywordsCode/Demo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/staticKeywordsCode/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/staticKeywordsCode/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/staticKeywordsCode/OuterClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/MyResource.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/ArithmeticExceptionCode.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/ArithmeticExceptionCode1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/NullPointerExceptionExample.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/Test3.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/Test4.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/ThrowKeywordInJava.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/ThrowKeywordInJava1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/ThrowKeywordInJava2.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/ThrowsKeywordInJava.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/keywordInJava/Child.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/keywordInJava/FinalKeyword.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/keywordInJava/Parent.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/keywordInJava/Vehicle.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/staticKeywordsCode/Calculator.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/staticKeywordsCode/Calculator1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/staticKeywordsCode/Demo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/staticKeywordsCode/Employee.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/staticKeywordsCode/Main.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/staticKeywordsCode/MainClass.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/staticKeywordsCode/OuterClass$InnerClass1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/staticKeywordsCode/OuterClass$InnerClass2.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/staticKeywordsCode/OuterClass$InnerClass3.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/staticKeywordsCode/OuterClass.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/oops_sheetal/Abstract.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oops_sheetal/Abstract.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/oops_sheetal/Interface.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/oops_sheetal/Polymorphism_runtime.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oops_sheetal/Polymorphism_runtime.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/InterfaceListener/MyListener.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/InterfaceListener/MyListener.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/InterfaceListener/TestClass.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/InterfaceListener/TestClass.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/accessModifierInJava/AllAccessModifiersExample.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/accessModifierInJava/AllAccessModifiersExample.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/accessModifierInJava/SamePackageClass.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/accessModifierInJava/SamePackageClass.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/accessModifierInJavaOtherPackage/SubClassOtherPackage.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/accessModifierInJavaOtherPackage/SubClassOtherPackage.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/arrayInJava/EverywhereClass.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/arrayInJava/EverywhereClass.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/encapsulationInJava/EncapsulationExample.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/encapsulationInJava/EncapsulationExample.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/CheckedExample.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/CheckedExample.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/CheckedExample1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/CheckedExample1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/ExceptionCode.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/ExceptionCode.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/ExceptionHandle.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/ExceptionHandle.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/Test.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/Test.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/Test0.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/Test0.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/Test1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/Test1.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/JavaConcept" beforeDir="false" afterPath="$PROJECT_DIR$/JavaConcept" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/Test2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/exceptionsInJavaCode/Test2.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/Test2.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/exceptionsInJavaCode/Test2.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/interfaceInJava/Bike.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/interfaceInJava/Bike.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/interfaceInJava/Car.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/interfaceInJava/Car.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/interfaceInJava/Vehicle.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/interfaceInJava/Vehicle.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/oops_sheetal/Abstract01$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/oops_sheetal/Abstract01.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/oops_sheetal/Abstract01.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -112,6 +136,8 @@
   "keyToString": {
     "Application.AdditionOfTwoNumbers.executor": "Run",
     "Application.AllAccessModifiersExample.executor": "Run",
+    "Application.ArithmeticExceptionCode.executor": "Run",
+    "Application.ArithmeticExceptionCode1.executor": "Run",
     "Application.Arr1.executor": "Run",
     "Application.Arr2.executor": "Run",
     "Application.ArraySort.executor": "Run",
@@ -124,15 +150,18 @@
     "Application.ClassC.executor": "Run",
     "Application.ConstructorCodeOne.executor": "Run",
     "Application.ConstructorCodeTwo.executor": "Debug",
+    "Application.Demo.executor": "Debug",
     "Application.Dog.executor": "Run",
     "Application.DuplicateElements.executor": "Run",
     "Application.DuplicateNumber.executor": "Run",
     "Application.EncapsulationExample.executor": "Debug",
     "Application.ExceptionCode.executor": "Run",
     "Application.ExceptionHandle.executor": "Run",
-    "Application.Interface_01.executor": "Run",
     "Application.IntersactioArrays.executor": "Run",
     "Application.KthLargest.executor": "Run",
+    "Application.Main (1).executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.MainClass (1).executor": "Run",
     "Application.MainClass.executor": "Run",
     "Application.MainMethodOverload.executor": "Debug",
     "Application.MajorityElement.executor": "Run",
@@ -141,6 +170,8 @@
     "Application.MethodOverloading.executor": "Run",
     "Application.MissingNumber.executor": "Run",
     "Application.NonRepeated.executor": "Run",
+    "Application.NullPointerExceptionExample.executor": "Run",
+    "Application.OuterClass.executor": "Run",
     "Application.Practice.executor": "Run",
     "Application.PrimeNumber.executor": "Run",
     "Application.PrivateAccessModifierExample.executor": "Run",
@@ -154,6 +185,12 @@
     "Application.Test0.executor": "Run",
     "Application.Test1.executor": "Run",
     "Application.Test2.executor": "Run",
+    "Application.Test3.executor": "Run",
+    "Application.Test4.executor": "Run",
+    "Application.ThrowKeywordInJava.executor": "Run",
+    "Application.ThrowKeywordInJava1.executor": "Debug",
+    "Application.ThrowKeywordInJava2.executor": "Run",
+    "Application.ThrowsKeywordInJava.executor": "Run",
     "Application.Tiger.executor": "Run",
     "Application.TypesOfConstructor.executor": "Run",
     "Application.ZerosToTheEnd (1).executor": "Run",
@@ -161,10 +198,8 @@
     "Application.ZerosToTheEnd (3).executor": "Run",
     "Application.ZerosToTheEnd (4).executor": "Run",
     "Application.ZerosToTheEnd.executor": "Run",
-    "Application.child9.executor": "Run",
     "Application.constructorInJava.Students.executor": "Debug",
-    "Application.intersections_2array.executor": "Run",
-    "Application.merge_value2D.executor": "Run",
+    "Application.non_repeating_value.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -173,7 +208,7 @@
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "copilot.chat.legacySessionMetadata.migrated": "true",
-    "git-widget-placeholder": "Sheetal",
+    "git-widget-placeholder": "Merging Sheetal",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "C:/Users/Aman Kumar/IdeaProjects/JavaCode/src/main/java/methodOverride",
     "node.js.detected.package.jshint": "true",
@@ -201,14 +236,14 @@
     </key>
   </component>
   <component name="RunManager">
-    <configuration name="CheckedExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+    <configuration name="Demo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="ALTERNATIVE_JRE_PATH" value="26" />
       <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="exceptionsInJavaCode.CheckedExample" />
+      <option name="MAIN_CLASS_NAME" value="staticKeywordsCode.Demo" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="exceptionsInJavaCode.*" />
+          <option name="PATTERN" value="staticKeywordsCode.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -216,14 +251,14 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="CheckedExample1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="ALTERNATIVE_JRE_PATH" value="26" />
       <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="exceptionsInJavaCode.CheckedExample1" />
+      <option name="MAIN_CLASS_NAME" value="staticKeywordsCode.Main" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="exceptionsInJavaCode.*" />
+          <option name="PATTERN" value="staticKeywordsCode.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -231,14 +266,44 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ExceptionHandle" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+    <configuration name="MainClass (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="ALTERNATIVE_JRE_PATH" value="26" />
       <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="exceptionsInJavaCode.ExceptionHandle" />
+      <option name="MAIN_CLASS_NAME" value="staticKeywordsCode.MainClass" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="exceptionsInJavaCode.*" />
+          <option name="PATTERN" value="staticKeywordsCode.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MainClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="26" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="staticKeywordsCode.MainClass" />
+      <module name="JavaCode" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="staticKeywordsCode.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OuterClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="26" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="staticKeywordsCode.OuterClass" />
+      <module name="JavaCode" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="staticKeywordsCode.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -276,36 +341,6 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Test0" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="ALTERNATIVE_JRE_PATH" value="26" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="exceptionsInJavaCode.Test0" />
-      <module name="JavaCode" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="exceptionsInJavaCode.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="Test1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="ALTERNATIVE_JRE_PATH" value="26" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="exceptionsInJavaCode.Test1" />
-      <module name="JavaCode" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="exceptionsInJavaCode.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <configuration default="true" type="Application" factoryName="Application">
       <option name="ALTERNATIVE_JRE_PATH" value="26" />
       <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
@@ -318,19 +353,19 @@
       <item itemvalue="Application.ReversedArray" />
       <item itemvalue="Application.Strings" />
       <item itemvalue="Application.second_smallest" />
-      <item itemvalue="Application.CheckedExample" />
-      <item itemvalue="Application.CheckedExample1" />
-      <item itemvalue="Application.Test0" />
-      <item itemvalue="Application.ExceptionHandle" />
-      <item itemvalue="Application.Test1" />
+      <item itemvalue="Application.Demo" />
+      <item itemvalue="Application.MainClass" />
+      <item itemvalue="Application.MainClass (1)" />
+      <item itemvalue="Application.Main" />
+      <item itemvalue="Application.OuterClass" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.CheckedExample1" />
-        <item itemvalue="Application.CheckedExample" />
-        <item itemvalue="Application.Test0" />
-        <item itemvalue="Application.Test1" />
-        <item itemvalue="Application.ExceptionHandle" />
+        <item itemvalue="Application.Demo" />
+        <item itemvalue="Application.MainClass (1)" />
+        <item itemvalue="Application.MainClass" />
+        <item itemvalue="Application.OuterClass" />
+        <item itemvalue="Application.Main" />
       </list>
     </recent_temporary>
   </component>

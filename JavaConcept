@@ -130,3 +130,64 @@ In Exception object we are having three information:
 1. Name of the exception
 2. Description of the exception
 3. Stack trace of the exception
+
+Methods to print exception information:
+1. printStackTrace() - This method prints the stack trace of the exception to the standard error stream. It provides information about the sequence of method calls that led to the exception, helping in
+2. getMessage() - This method returns a detailed message about the exception, which can be useful for understanding the cause of the error.
+3. toString() - This method returns a string representation of the exception, including the name of the exception and its message.
+Difference between throw and throws:
+1. throw:
+- The throw keyword is used to explicitly throw an exception from a method or a block of code
+- It is followed by an instance of the exception class that you want to throw.
+- It is used within the method body to indicate that an exception has occurred and needs to be handled.
+- Example:
+```java
+public void divide(int a, int b) {
+    if (b == 0) {
+        throw new ArithmeticException("Division by zero is not allowed.");
+    }
+    System.out.println("Result: " + (a / b));
+}
+2. throws:
+- The throws keyword is used in the method signature to declare that a method may throw one or more exceptions.
+- It is followed by a list of exception classes that the method may throw.
+- It is used to indicate to the caller of the method that it may throw certain exceptions and they need to be handled.
+- Example:
+```java
+public void readFile(String fileName) throws IOException {
+    // Method implementation
+}
+
+Keywords in Java:
+1. Keywords are reserved words in Java that have a predefined meaning and cannot be used as
+identifiers
+List of some commonly used keywords in Java:
+- abstract
+- asser
+- boolean
+- break
+More Keywords:
+this,super,final,finally,finalize,throw,throws,static
+
+Collections in Java:
+Difference between Array and Collection:
+1. Array:
+- Fixed size: The size of an array is determined at the time of its creation and cannot be changed later.
+- Homogeneous: An array can only hold elements of the same data type.
+- Memory allocation: Arrays are allocated in contiguous memory locations.
+- Performance: Arrays provide fast access to elements using index-based access.
+2. Collection:
+- Dynamic size: Collections can grow or shrink in size dynamically as elements are added or removed.
+- Heterogeneous: Collections can hold elements of different data types (if using generics, they can be type-safe).
+- Memory allocation: Collections may use different data structures (like linked lists, hash tables, etc)
+- Performance: Collections may have varying performance characteristics based on the underlying data structure used.
+
+What is Collection in Java?
+1. A collection is a group of individual objects represented as a single unit. A collection in Java is a framework that provides an architecture to store and manipulate a group of objects.
+2. It is part of the Java Collections Framework (JCF) and provides various interfaces, classes, and algorithms to work with data structures like lists, sets, queues, and maps
+3. Collections provide methods to add, remove, search, and sort elements, making it easier
+4. Collections can be categorized into three main types:
+   - List: An ordered collection that allows duplicate elements. Examples include ArrayList, LinkedList, and Vector.
+   - Set: A collection that does not allow duplicate elements. Examples include HashSet, LinkedHashSet, and TreeSet.
+   - Queue: A collection that follows the First-In-First-Out (FIFO) principle. Examples include LinkedList, PriorityQueue, and ArrayDeque.
+   - Map: A collection that maps keys to values, where each key is unique. Examples include HashMap, LinkedHashMap, and TreeMap.

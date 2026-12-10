@@ -7,7 +7,6 @@
     <list default="true" id="5de5ca3e-5747-431d-a757-678ad2b389b4" name="Changes" comment="test">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/JavaConcept" beforeDir="false" afterPath="$PROJECT_DIR$/JavaConcept" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/JavaCollectionFramewordCode/StackCode1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/JavaCollectionFramewordCode/StackCode1.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -80,6 +79,9 @@
     "Application.LinkedHashSetCode1.executor": "Run",
     "Application.LinkedListCode.executor": "Run",
     "Application.ListCollectionCode.executor": "Run",
+    "Application.MapCode1.executor": "Run",
+    "Application.QueueCode1.executor": "Run",
+    "Application.QueueCode2.executor": "Run",
     "Application.StackCode1.executor": "Run",
     "Application.TresSetCode.executor": "Run",
     "Application.TresSetCode1.executor": "Run",
@@ -98,18 +100,19 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="JavaCollectionFramewordCode.queueCode" />
       <recent name="JavaCollectionFramewordCode.SetCode" />
       <recent name="JavaCollectionFramewordCode" />
       <recent name="arrayInJava" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.TresSetCode1">
-    <configuration name="HashSetCode1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="JavaCollectionFramewordCode.SetCode.HashSetCode1" />
+  <component name="RunManager" selected="Application.MapCode1">
+    <configuration name="MapCode1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="mapInJava.MapCode1" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="JavaCollectionFramewordCode.SetCode.*" />
+          <option name="PATTERN" value="mapInJava.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -117,12 +120,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="LinkedHashSetCode1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="JavaCollectionFramewordCode.SetCode.LinkedHashSetCode1" />
+    <configuration name="QueueCode1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="JavaCollectionFramewordCode.queueCode.QueueCode1" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="JavaCollectionFramewordCode.SetCode.*" />
+          <option name="PATTERN" value="JavaCollectionFramewordCode.queueCode.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -130,12 +133,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="StackCode1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="JavaCollectionFramewordCode.StackCode1" />
+    <configuration name="QueueCode2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="JavaCollectionFramewordCode.queueCode.QueueCode2" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="JavaCollectionFramewordCode.*" />
+          <option name="PATTERN" value="JavaCollectionFramewordCode.queueCode.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -171,11 +174,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.MapCode1" />
+        <item itemvalue="Application.QueueCode2" />
+        <item itemvalue="Application.QueueCode1" />
         <item itemvalue="Application.TresSetCode1" />
         <item itemvalue="Application.TresSetCode" />
-        <item itemvalue="Application.LinkedHashSetCode1" />
-        <item itemvalue="Application.HashSetCode1" />
-        <item itemvalue="Application.StackCode1" />
       </list>
     </recent_temporary>
   </component>

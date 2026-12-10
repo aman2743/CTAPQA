@@ -262,3 +262,23 @@ TreeSet:
 5. null values are not allowed.
 6. TreeSet is not synchronized, meaning that it is not thread-safe.
 7. initial size of TreeSet is 16 and load factor is 0.75. When the number of elements exceeds the product of the initial size and load factor, the capacity of the TreeSet is increased by doubling its size.
+Queue Collection:
+1. A Queue is a collection that follows the First-In-First-Out (FIFO) principle, meaning that the first element added to the queue will be the first one to be removed.
+2. The Queue interface is part of the java.util package and is widely used in Java programming for managing collections of data that need to be processed in a specific order.
+3. Common implementations of the Queue  interface include:
+   - LinkedList: A doubly-linked list implementation of the Queue interface. It allows for efficient insertion and deletion of elements, especially in scenarios where elements are frequently added or removed from the queue.
+   - PriorityQueue: A priority queue implementation of the Queue interface. It orders elements based on their natural ordering or a custom comparator, meaning that elements with higher priority will be processed before those with lower priority.
+   - ArrayDeque: A resizable array implementation of the Deque interface, which extends the Queue interface. It allows for efficient insertion and deletion of elements at both ends of the deque.
+
+Map in java:
+Map definition:
+1. A Map is a collection that maps keys to values, where each key is unique and maps to a single value. It allows for efficient retrieval, insertion, and deletion of key-value pairs
+2. Duplicate keys are not allowed in a Map, meaning that each key must be unique but values can be duplicated
+3. Each key value pair in a Map is called an entry.Hence Map can be considered as a collection of entries.
+4. Common implementations of the Map interface include:
+   - HashMap: A hash table-based implementation of the Map interface. It provides constant time performance for basic operations like get and put, but does not guarantee any specific order of the key-value pairs.
+   - LinkedHashMap: A hash table and linked list implementation of the Map interface. It maintains the insertion order of key-value pairs, meaning that pairs are stored in the order they are added to the map.
+   - TreeMap: A red-black tree-based implementation of the Map interface
+
+
+

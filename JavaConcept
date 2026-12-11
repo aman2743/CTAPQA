@@ -191,3 +191,94 @@ What is Collection in Java?
    - Set: A collection that does not allow duplicate elements. Examples include HashSet, LinkedHashSet, and TreeSet.
    - Queue: A collection that follows the First-In-First-Out (FIFO) principle. Examples include LinkedList, PriorityQueue, and ArrayDeque.
    - Map: A collection that maps keys to values, where each key is unique. Examples include HashMap, LinkedHashMap, and TreeMap.
+   List:
+  Properties of List interface:
+   a. Child interface of Collection interface
+   b. It allows duplicate elements
+   c. Insertion order is preserved, meaning that elements are stored in the order they are added to the list.
+
+   - The List interface is part of the java.util package and is widely used in Java programming for managing collections of data.
+1. An ordered collection that allows duplicate elements.
+2. Elements in a list can be accessed by their index, and the order of elements is
+maintained.
+3. Common implementations of the List interface include:
+   - ArrayList: A resizable array implementation of the List interface. It provides fast random access to elements but may have slower insertion and deletion operations compared to linked lists.
+   - LinkedList: A doubly-linked list implementation of the List interface. It allows for efficient insertion and deletion of   elements but may have slower random access compared to array-based lists.
+   - Vector: A synchronized resizable array implementation of the List interface. It is similar to ArrayList but is thread-safe, making it suitable for multi-threaded environments.
+
+   ArrayList:
+1. Duplicate elements are allowed in an ArrayList, meaning that you can add the same element multiple times.
+2. ArrayList is a resizable array implementation of the List interface in Java.
+3. Arraylist uses data structure and name of the data structure is dynamic array. It is part of the java.util package and provides a dynamic array that can grow or shrink in size as elements are added or removed.
+4. ArrayList can store heterogeneous data types but it is not recommended. It is better to use generics to ensure type safety.
+5. It provides fast random access to elements using an index, making it suitable for scenarios where frequent access to elements is required.
+6. ArrayList is not synchronized, meaning that it is not thread-safe. If multiple threads access an ArrayList concurrently, and at least one of the threads modifies the list structurally, it must be synchronized externally.
+
+LinkedList:
+1. LinkedList is a doubly-linked list implementation of the List interface in Java.
+2. It allows for efficient insertion and deletion of elements, especially in scenarios where elements are frequently added or removed from the list.
+3. LinkedList can store heterogeneous data types but it is not recommended. It is better to use generics to ensure type safety.
+4. It provides sequential access to elements, meaning that elements are accessed in the order they are stored in the list.
+5.  LinkedList is not synchronized, meaning that it is not thread-safe. If multiple threads access a LinkedList concurrently, and at least one of the threads modifies the list structurally, it must be synchronized externally.
+
+Vector:
+1. Vector is a synchronized resizable array implementation of the List interface in Java.
+2. It is similar to ArrayList but is thread-safe, making it suitable for multi-threaded environments.
+3. Vector can store heterogeneous data types but it is not recommended. It is better to use generics to ensure type safety.
+4. It provides fast random access to elements using an index, making it suitable for scenarios where frequent access to elements is required.
+6. Vector is synchronized, meaning that it is thread-safe. If multiple threads access a Vector concurrently, no external synchronization is required.
+
+Set Collection:
+1. A Set is a collection that does not allow duplicate elements, meaning that each element in the set must be unique.
+2. The Set interface is part of the java.util package and is widely used in Java programming for managing collections of unique data.
+3. Common implementations of the Set interface include:
+   - HashSet: A hash table-based implementation of the Set interface. It provides constant  time performance for basic operations like add, remove, and contains, but does not guarantee any specific order of elements.
+   - LinkedHashSet: A hash table and linked list implementation of the Set interface. It maintains the insertion order of elements, meaning that elements are stored in the order they are added to the set.
+   - TreeSet: A red-black tree-based implementation of the Set interface. It provides a sorted set of elements, meaning that elements are stored in a specific order based on their natural ordering
+
+   HashSet:
+1. HashSet is a hash table-based implementation of the Set interface in Java i.e. the underlying data structure is a hash table.
+2. It does not allow duplicate elements, meaning that each element in the HashSet must be unique.
+3. Insertion order is not preserved.
+4. Heterogeneous data types are allowed.
+5. null values are allowed, but only one null value can be stored in a HashSet.
+6. HashSet is not synchronized, meaning that it is not thread-safe.
+7. initial size of HashSet is 16 and load factor is 0.75. When the number of elements exceeds the product of the initial size and load factor, the capacity of the HashSet is increased by doubling its size.
+
+LinkedHashSet:
+1. LinkedHashSet is a hash table and linked list implementation of the Set interface in Java.
+2. It maintains the insertion order of elements, meaning that elements are stored in the order they are added to the set.
+3. It does not allow duplicate elements.
+4. Heterogeneous data types are allowed.
+5. null values are allowed, but only one null value can be stored in a LinkedHashSet.
+6. LinkedHashSet is not synchronized, meaning that it is not thread-safe.
+7. initial size of LinkedHashSet is 16 and load factor is 0.75. When the number of elements exceeds the product of the initial size and load factor, the capacity of the LinkedHashSet is increased by doubling its size.
+
+TreeSet:
+1. TreeSet is a red-black tree-based implementation of the Set interface in Java.
+2. It provides a sorted set of elements, meaning that elements are stored in a specific order based on their natural ordering or a custom comparator.
+3. It does not allow duplicate elements.
+4. Heterogeneous data types are not allowed.
+5. null values are not allowed.
+6. TreeSet is not synchronized, meaning that it is not thread-safe.
+7. initial size of TreeSet is 16 and load factor is 0.75. When the number of elements exceeds the product of the initial size and load factor, the capacity of the TreeSet is increased by doubling its size.
+Queue Collection:
+1. A Queue is a collection that follows the First-In-First-Out (FIFO) principle, meaning that the first element added to the queue will be the first one to be removed.
+2. The Queue interface is part of the java.util package and is widely used in Java programming for managing collections of data that need to be processed in a specific order.
+3. Common implementations of the Queue  interface include:
+   - LinkedList: A doubly-linked list implementation of the Queue interface. It allows for efficient insertion and deletion of elements, especially in scenarios where elements are frequently added or removed from the queue.
+   - PriorityQueue: A priority queue implementation of the Queue interface. It orders elements based on their natural ordering or a custom comparator, meaning that elements with higher priority will be processed before those with lower priority.
+   - ArrayDeque: A resizable array implementation of the Deque interface, which extends the Queue interface. It allows for efficient insertion and deletion of elements at both ends of the deque.
+
+Map in java:
+Map definition:
+1. A Map is a collection that maps keys to values, where each key is unique and maps to a single value. It allows for efficient retrieval, insertion, and deletion of key-value pairs
+2. Duplicate keys are not allowed in a Map, meaning that each key must be unique but values can be duplicated
+3. Each key value pair in a Map is called an entry.Hence Map can be considered as a collection of entries.
+4. Common implementations of the Map interface include:
+   - HashMap: A hash table-based implementation of the Map interface. It provides constant time performance for basic operations like get and put, but does not guarantee any specific order of the key-value pairs.
+   - LinkedHashMap: A hash table and linked list implementation of the Map interface. It maintains the insertion order of key-value pairs, meaning that pairs are stored in the order they are added to the map.
+   - TreeMap: A red-black tree-based implementation of the Map interface
+
+
+

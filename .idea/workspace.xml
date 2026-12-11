@@ -3,12 +3,10 @@
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
-  <component name="BackgroundAgentGlobalSettings">
-    <option name="selectedModelId" value="auto" />
-  </component>
   <component name="ChangeListManager">
-    <list default="true" id="05f36dbf-929b-45e8-bb61-f58103befd62" name="Changes" comment="Commit code on 29th Sept">
-      <changelist_data name="Aman Kumar" email="kush@274306" automatic="false" />
+    <list default="true" id="5de5ca3e-5747-431d-a757-678ad2b389b4" name="Changes" comment="test">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/JavaConcept" beforeDir="false" afterPath="$PROJECT_DIR$/JavaConcept" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -17,34 +15,23 @@
   </component>
   <component name="CopilotPersistence">
     <persistenceIdMap>
-      <entry key="_C:/Users/Aman Kumar/IdeaProjects/JavaCode" value="3LlgYtFt7QRsS4oruBAWOHzRVw0" />
+      <entry key="_C:/Users/Aman Kumar/IdeaProjects/JavaCode" value="3N5brypvwJ11dgl2YB4PGtEdcRi" />
     </persistenceIdMap>
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Interface" />
         <option value="Class" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="PREVIOUS_COMMIT_AUTHORS">
-      <list>
-        <option value="Aman Kumar &lt;kush@274306&gt;" />
-      </list>
-    </option>
-    <option name="RECENT_BRANCH_BY_REPOSITORY">
-      <map>
-        <entry key="$PROJECT_DIR$" value="AMANCTAP" />
-      </map>
-    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
     &quot;state&quot;: &quot;OPEN&quot;,
-    &quot;assignee&quot;: &quot;DP-1311&quot;
+    &quot;assignee&quot;: &quot;aman2743&quot;
   }
 }</component>
   <component name="GithubPullRequestsUISettings">{
@@ -53,31 +40,28 @@
     &quot;accountId&quot;: &quot;515cb396-3974-4bad-8fd5-6daedc6f0ce8&quot;
   }
 }</component>
-  <component name="MarkdownSettingsMigration">
-    <option name="stateVersion" value="1" />
-  </component>
-  <component name="ProblemsViewState">
-    <option name="selectedTabId" value="CurrentFile" />
-  </component>
   <component name="ProjectColorInfo">{
-  &quot;associatedIndex&quot;: 0,
-  &quot;fromUser&quot;: false
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 0
 }</component>
-  <component name="ProjectId" id="3JzTDDuDhqEnUKoXtkTZ18A5s4k" />
+  <component name="ProjectId" id="3Mzq6eA4SC6L8EY1yh3Rqd74mAx" />
   <component name="ProjectLevelVcsManager">
     <OptionsSetting value="false" id="Update" />
   </component>
   <component name="ProjectSessionTemplates">
     <option name="panelTemplate">
       <template>
-        <option name="modeId" value="Ask" />
+        <option name="ensembleEnabled" value="true" />
+        <option name="ensembleTierId" value="balance" />
+        <option name="modeId" value="Agent" />
         <option name="model">
           <model>
             <option name="modelType" value="builtin_id" />
-            <option name="modelValue" value="auto" />
+            <option name="modelValue" value="ensemble" />
           </model>
         </option>
-        <option name="targetType" value="LOCAL" />
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
       </template>
     </option>
     <option name="version" value="1" />
@@ -86,120 +70,49 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.AdditionOfTwoNumbers.executor&quot;: &quot;Run&quot;,
-    &quot;Application.AllAccessModifiersExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ArithmeticExceptionCode.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ArithmeticExceptionCode1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Arr1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Arr2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ArraySort.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Arrays.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Bike.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Car.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CheckedExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CheckedExample1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ClassB.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ClassC.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ConstructorCodeOne.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ConstructorCodeTwo.executor&quot;: &quot;Debug&quot;,
-    &quot;Application.Demo.executor&quot;: &quot;Debug&quot;,
-    &quot;Application.Dog.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DuplicateElements.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DuplicateNumber.executor&quot;: &quot;Run&quot;,
-    &quot;Application.EncapsulationExample.executor&quot;: &quot;Debug&quot;,
-    &quot;Application.ExceptionCode.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ExceptionHandle.executor&quot;: &quot;Run&quot;,
-    &quot;Application.IntersactioArrays.executor&quot;: &quot;Run&quot;,
-    &quot;Application.KthLargest.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Main (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MainClass (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.MainClass.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MainMethodOverload.executor&quot;: &quot;Debug&quot;,
-    &quot;Application.MajorityElement.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MergedArrays.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MergedTwoArrays.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MethodOverloading.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MissingNumber.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Multiple_repeating_Value.executor&quot;: &quot;Run&quot;,
-    &quot;Application.NonRepeated.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Non_Repating_Char.executor&quot;: &quot;Run&quot;,
-    &quot;Application.NullPointerExceptionExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.OuterClass.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Practice.executor&quot;: &quot;Run&quot;,
-    &quot;Application.PrimeNumber.executor&quot;: &quot;Run&quot;,
-    &quot;Application.PrivateAccessModifierExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Programmer.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ReversedArray.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SecondHighest.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Strings.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Students.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SumEqualsToTarget.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Test.executor&quot;: &quot;Debug&quot;,
-    &quot;Application.Test0.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Test1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Test2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Test3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Test4.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThrowKeywordInJava.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThrowKeywordInJava1.executor&quot;: &quot;Debug&quot;,
-    &quot;Application.ThrowKeywordInJava2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThrowsKeywordInJava.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Tiger.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TypesOfConstructor.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ZerosToTheEnd (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ZerosToTheEnd (2).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ZerosToTheEnd (3).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ZerosToTheEnd (4).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ZerosToTheEnd.executor&quot;: &quot;Run&quot;,
-    &quot;Application.constructorInJava.Students.executor&quot;: &quot;Debug&quot;,
-    &quot;Application.non_repeating_value.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;Sheetal&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Aman Kumar/IdeaProjects/JavaCode/src/main/java/methodOverride&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Problems&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.ArrayListCode1.executor": "Run",
+    "Application.ArrayListCode2.executor": "Run",
+    "Application.ArrayListCode3.executor": "Run",
+    "Application.HashSetCode1.executor": "Run",
+    "Application.LinkedHashSetCode1.executor": "Run",
+    "Application.LinkedListCode.executor": "Run",
+    "Application.ListCollectionCode.executor": "Run",
+    "Application.MapCode1.executor": "Run",
+    "Application.QueueCode1.executor": "Run",
+    "Application.QueueCode2.executor": "Run",
+    "Application.StackCode1.executor": "Run",
+    "Application.TresSetCode.executor": "Run",
+    "Application.TresSetCode1.executor": "Run",
+    "Application.VectorCode1.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
-    <key name="CopyFile.RECENT_KEYS">
-      <recent name="C:\Users\Aman Kumar\IdeaProjects\JavaCode\src\main\java\methodOverride" />
-      <recent name="$PROJECT_DIR$/src/main/java" />
-      <recent name="$PROJECT_DIR$/target" />
-    </key>
     <key name="CopyClassDialog.RECENTS_KEY">
-      <recent name="exceptionsInJavaCode" />
-      <recent name="constructorInJava" />
-      <recent name="ClassAndObjects" />
-      <recent name="Programs_Deepak" />
-      <recent name="JumpStatement" />
+      <recent name="JavaCollectionFramewordCode.queueCode" />
+      <recent name="JavaCollectionFramewordCode.SetCode" />
+      <recent name="JavaCollectionFramewordCode" />
+      <recent name="arrayInJava" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.ReversedArray">
-    <configuration name="Demo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="ALTERNATIVE_JRE_PATH" value="26" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="staticKeywordsCode.Demo" />
+  <component name="RunManager" selected="Application.MapCode1">
+    <configuration name="MapCode1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="mapInJava.MapCode1" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="staticKeywordsCode.*" />
+          <option name="PATTERN" value="mapInJava.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -207,14 +120,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="ALTERNATIVE_JRE_PATH" value="26" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="staticKeywordsCode.Main" />
+    <configuration name="QueueCode1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="JavaCollectionFramewordCode.queueCode.QueueCode1" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="staticKeywordsCode.*" />
+          <option name="PATTERN" value="JavaCollectionFramewordCode.queueCode.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -222,14 +133,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="MainClass (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="ALTERNATIVE_JRE_PATH" value="26" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="staticKeywordsCode.MainClass" />
+    <configuration name="QueueCode2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="JavaCollectionFramewordCode.queueCode.QueueCode2" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="staticKeywordsCode.*" />
+          <option name="PATTERN" value="JavaCollectionFramewordCode.queueCode.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -237,14 +146,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="MainClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="ALTERNATIVE_JRE_PATH" value="26" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="staticKeywordsCode.MainClass" />
+    <configuration name="TresSetCode" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="JavaCollectionFramewordCode.SetCode.TresSetCode" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="staticKeywordsCode.*" />
+          <option name="PATTERN" value="JavaCollectionFramewordCode.SetCode.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -252,14 +159,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="OuterClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="ALTERNATIVE_JRE_PATH" value="26" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="staticKeywordsCode.OuterClass" />
+    <configuration name="TresSetCode1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="JavaCollectionFramewordCode.SetCode.TresSetCode1" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="staticKeywordsCode.*" />
+          <option name="PATTERN" value="JavaCollectionFramewordCode.SetCode.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -267,165 +172,39 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ReversedArray" type="Application" factoryName="Application" nameIsGenerated="true">
-      <option name="ALTERNATIVE_JRE_PATH" value="26" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="programs_Deepak.arrays.ReversedArray" />
-      <module name="JavaCode" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="programs_Deepak.arrays.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="Strings" type="Application" factoryName="Application" nameIsGenerated="true">
-      <option name="ALTERNATIVE_JRE_PATH" value="26" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="programs_Deepak.strings.Strings" />
-      <module name="JavaCode" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="programs_Deepak.strings.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration default="true" type="Application" factoryName="Application">
-      <option name="ALTERNATIVE_JRE_PATH" value="26" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <module name="JavaCode" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <list>
-      <item itemvalue="Application.ReversedArray" />
-      <item itemvalue="Application.Strings" />
-      <item itemvalue="Application.second_smallest" />
-      <item itemvalue="Application.Demo" />
-      <item itemvalue="Application.MainClass" />
-      <item itemvalue="Application.MainClass (1)" />
-      <item itemvalue="Application.Main" />
-      <item itemvalue="Application.OuterClass" />
-    </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.Demo" />
-        <item itemvalue="Application.MainClass (1)" />
-        <item itemvalue="Application.MainClass" />
-        <item itemvalue="Application.OuterClass" />
-        <item itemvalue="Application.Main" />
+        <item itemvalue="Application.MapCode1" />
+        <item itemvalue="Application.QueueCode2" />
+        <item itemvalue="Application.QueueCode1" />
+        <item itemvalue="Application.TresSetCode1" />
+        <item itemvalue="Application.TresSetCode" />
       </list>
     </recent_temporary>
   </component>
-  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10315.125" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10315.125" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="05f36dbf-929b-45e8-bb61-f58103befd62" name="Changes" comment="" />
-      <created>1790662775686</created>
+      <changelist id="5de5ca3e-5747-431d-a757-678ad2b389b4" name="Changes" comment="test" />
+      <created>1796363576508</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1790662775686</updated>
+      <updated>1796363576508</updated>
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
-  <component name="Vcs.Log.Tabs.Properties">
-    <option name="OPEN_GENERIC_TABS">
-      <map>
-        <entry key="6bd64dc9-02f5-47c5-845f-1a011e674b1f" value="TOOL_WINDOW" />
-      </map>
-    </option>
-    <option name="TAB_STATES">
-      <map>
-        <entry key="6bd64dc9-02f5-47c5-845f-1a011e674b1f">
-          <value>
-            <State>
-              <option name="FILTERS">
-                <map>
-                  <entry key="branch">
-                    <value>
-                      <list>
-                        <option value="HEAD" />
-                      </list>
-                    </value>
-                  </entry>
-                  <entry key="structure">
-                    <value>
-                      <list>
-                        <option value="dir:/Users/deepakpanwar/Desktop/IntelliJ/CTAPQA/src/main/java/programs_Deepak/arrays" />
-                      </list>
-                    </value>
-                  </entry>
-                </map>
-              </option>
-              <option name="SHOW_ONLY_AFFECTED_CHANGES" value="true" />
-            </State>
-          </value>
-        </entry>
-        <entry key="MAIN">
-          <value>
-            <State />
-          </value>
-        </entry>
-      </map>
-    </option>
-  </component>
   <component name="VcsManagerConfiguration">
-    <option name="LAST_COMMIT_MESSAGE" value="" />
-  </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/main/java/abstractClassInJava2/Car.java</url>
-          <line>5</line>
-          <option name="timeStamp" value="7" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/main/java/abstractClassInJava2/Car.java</url>
-          <line>15</line>
-          <option name="timeStamp" value="9" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/main/java/abstractClassInJava2/Car.java</url>
-          <line>10</line>
-          <option name="timeStamp" value="10" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-method">
-          <url>file://$PROJECT_DIR$/src/main/java/abstractClassInJava2/Car.java</url>
-          <line>4</line>
-          <properties class="abstractClassInJava2.Car" method="&lt;init&gt;">
-            <option name="EMULATED" value="true" />
-            <option name="WATCH_EXIT" value="false" />
-          </properties>
-          <option name="timeStamp" value="11" />
-        </line-breakpoint>
-        <breakpoint type="java-exception">
-          <properties class="java.lang.ArithmeticException" package="java.lang" />
-          <option name="timeStamp" value="17" />
-        </breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
-  </component>
-  <component name="XSLT-Support.FileAssociations.UIState">
-    <expand />
-    <select />
-  </component>
-  <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/CTAPQA$PrimeNumber.ic" NAME="PrimeNumber Coverage Results" MODIFIED="1792048296415" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" />
-    <SUITE FILE_PATH="coverage/CTAPQA$ReversedArray.ic" NAME="ReversedArray Coverage Results" MODIFIED="1792747278579" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
-      <FILTER>Programs_Deepak.*</FILTER>
-    </SUITE>
-    <SUITE FILE_PATH="coverage/CTAPQA$Arrays.ic" NAME="Arrays Coverage Results" MODIFIED="1792048318481" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" />
+    <MESSAGE value="test" />
+    <option name="LAST_COMMIT_MESSAGE" value="test" />
   </component>
 </project>

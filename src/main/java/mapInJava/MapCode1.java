@@ -11,5 +11,7 @@ public class MapCode1 {
         map.put(345,"Sohan");
         map.put(345,"Radha");
         System.out.println(map);
+        System.out.println(map.get(334));
+
     }
 }

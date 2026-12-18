@@ -6,7 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="5de5ca3e-5747-431d-a757-678ad2b389b4" name="Changes" comment="test">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/JavaConcept" beforeDir="false" afterPath="$PROJECT_DIR$/JavaConcept" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/mapInJava/MapCode1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/mapInJava/MapCode1.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -70,45 +70,52 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.ArrayListCode1.executor": "Run",
-    "Application.ArrayListCode2.executor": "Run",
-    "Application.ArrayListCode3.executor": "Run",
-    "Application.HashSetCode1.executor": "Run",
-    "Application.LinkedHashSetCode1.executor": "Run",
-    "Application.LinkedListCode.executor": "Run",
-    "Application.ListCollectionCode.executor": "Run",
-    "Application.MapCode1.executor": "Run",
-    "Application.QueueCode1.executor": "Run",
-    "Application.QueueCode2.executor": "Run",
-    "Application.StackCode1.executor": "Run",
-    "Application.TresSetCode.executor": "Run",
-    "Application.TresSetCode1.executor": "Run",
-    "Application.VectorCode1.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "copilot.chat.legacySessionMetadata.migrated": "true",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.selected.package.jshint": "",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.ArrayListCode1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ArrayListCode2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ArrayListCode3.executor&quot;: &quot;Run&quot;,
+    &quot;Application.HashSetCode1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LinkedHashSetCode1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LinkedListCode.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ListCollectionCode.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MapCode1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MapCode2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MapCode3.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MapCode4.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MapProblemCode.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MapProblemCode1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MapProblemCode2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.QueueCode1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.QueueCode2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StackCode1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TresSetCode.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TresSetCode1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.VectorCode1.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="mapInJava" />
       <recent name="JavaCollectionFramewordCode.queueCode" />
       <recent name="JavaCollectionFramewordCode.SetCode" />
       <recent name="JavaCollectionFramewordCode" />
       <recent name="arrayInJava" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.MapCode1">
-    <configuration name="MapCode1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="mapInJava.MapCode1" />
+  <component name="RunManager" selected="Application.MapProblemCode2">
+    <configuration name="MapCode2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="mapInJava.MapCode2" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
@@ -120,12 +127,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="QueueCode1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="JavaCollectionFramewordCode.queueCode.QueueCode1" />
+    <configuration name="MapCode4" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="mapInJava.MapCode4" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="JavaCollectionFramewordCode.queueCode.*" />
+          <option name="PATTERN" value="mapInJava.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -133,12 +140,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="QueueCode2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="JavaCollectionFramewordCode.queueCode.QueueCode2" />
+    <configuration name="MapProblemCode" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="mapInJava.MapProblemCode" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="JavaCollectionFramewordCode.queueCode.*" />
+          <option name="PATTERN" value="mapInJava.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -146,12 +153,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="TresSetCode" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="JavaCollectionFramewordCode.SetCode.TresSetCode" />
+    <configuration name="MapProblemCode1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="mapInJava.MapProblemCode1" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="JavaCollectionFramewordCode.SetCode.*" />
+          <option name="PATTERN" value="mapInJava.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -159,12 +166,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="TresSetCode1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="JavaCollectionFramewordCode.SetCode.TresSetCode1" />
+    <configuration name="MapProblemCode2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="mapInJava.MapProblemCode2" />
       <module name="JavaCode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="JavaCollectionFramewordCode.SetCode.*" />
+          <option name="PATTERN" value="mapInJava.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -172,13 +179,21 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <list>
+      <item itemvalue="Application.second_smallest" />
+      <item itemvalue="Application.MapCode2" />
+      <item itemvalue="Application.MapCode4" />
+      <item itemvalue="Application.MapProblemCode" />
+      <item itemvalue="Application.MapProblemCode1" />
+      <item itemvalue="Application.MapProblemCode2" />
+    </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.MapCode1" />
-        <item itemvalue="Application.QueueCode2" />
-        <item itemvalue="Application.QueueCode1" />
-        <item itemvalue="Application.TresSetCode1" />
-        <item itemvalue="Application.TresSetCode" />
+        <item itemvalue="Application.MapProblemCode2" />
+        <item itemvalue="Application.MapProblemCode1" />
+        <item itemvalue="Application.MapProblemCode" />
+        <item itemvalue="Application.MapCode4" />
+        <item itemvalue="Application.MapCode2" />
       </list>
     </recent_temporary>
   </component>
